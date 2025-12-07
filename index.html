@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ThunderBeats Music Band</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0c0f16;
+        color: white;
+    }
+
+    header {
+        text-align: center;
+        padding: 25px;
+        background: #1e2633;
+        color: #ff4d4d;
+    }
+
+    nav {
+        text-align: center;
+        background: #2b3547;
+        padding: 12px;
+    }
+
+    nav a {
+        color: #ffb3b3;
+        text-decoration: none;
+        margin: 0 18px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #ff4d4d;
+        text-decoration: underline;
+    }
+
+    main {
+        padding: 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    section {
+        background: #1b222e;
+        border-radius: 8px;
+        padding: 25px;
+        margin-bottom: 40px;
+        border: 1px solid #3b4b61;
+    }
+
+    h2 {
+        color: #ff4d4d;
+        margin-top: 0;
+        margin-bottom: 15px;
+    }
+
+    /* Tour Table */
+    .tour-table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0 12px; /* space between rows */
+        color: #e5e5e5;
+    }
+
+    .tour-table th {
+        background: #ff4d4d;
+        padding: 14px;
+        border-radius: 6px;
+        color: #fff;
+        font-size: 16px;
+    }
+
+    .tour-table td {
+        background: #2b3547;
+        padding: 15px;
+        border: 1px solid #3b4b61;
+        border-radius: 6px;
+        font-size: 15px;
+    }
+
+    /* Merchandise Store */
+    .product {
+        border-bottom: 1px solid #3b4b61;
+        padding: 12px 0;
+        font-size: 16px;
+    }
+
+    .product:last-child {
+        border-bottom: none;
+    }
+
+    .buy-btn {
+        background: #ff4d4d;
+        padding: 8px 16px;
+        color: white;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+        float: right;
+        font-size: 14px;
+    }
+
+    .buy-btn:hover {
+        background: #cc0000;
+    }
+
+    /* Gallery */
+    .gallery-image {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 6px;
+        margin: 8px 0;
+        border: 1px solid #3b4b61;
+    }
+
+    footer {
+        text-align: center;
+        padding: 18px;
+        background: #1e2633;
+        color: #ffb3b3;
+        margin-top: 30px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>ThunderBeats Band</h1>
+    <p>Feel the Music 🎸 Feel the Thunder ⚡</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#music">Music Player</a>
+    <a href="#tour">Tour Dates</a>
+    <a href="#store">Merch Store</a>
+    <a href="#gallery">Gallery</a>
+</nav>
+
+<main>
+
+<!-- MUSIC PLAYER SECTION -->
+<section id="music">
+    <h2>🎧 Music Player</h2>
+    <p>Listen to our latest song:</p>
+
+    <audio controls>
+        <source src="sample-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <p><small>(Add your MP3 file named <b>sample-song.mp3</b> in the same folder)</small></p>
+</section>
+
+<!-- TOUR DATES SECTION -->
+<section id="tour">
+    <h2>🎤 Upcoming Tour Dates</h2>
+
+    <table class="tour-table">
+        <tr>
+            <th>Date</th>
+            <th>City</th>
+            <th>Venue</th>
+        </tr>
+
+        <tr>
+            <td>12 March 2025</td>
+            <td>Mumbai</td>
+            <td>Rock Arena Hall</td>
+        </tr>
+
+        <tr>
+            <td>25 March 2025</td>
+            <td>Delhi</td>
+            <td>Star Night Stage</td>
+        </tr>
+
+        <tr>
+            <td>5 April 2025</td>
+            <td>Bangalore</td>
+            <td>Live Groove Stadium</td>
+        </tr>
+    </table>
+</section>
+
+<!-- MERCH STORE SECTION -->
+<section id="store">
+    <h2>🛒 Merchandise Store</h2>
+
+    <div class="product">
+        <strong>ThunderBeats Band T-Shirt</strong> — ₹599
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product">
+        <strong>Band Cap</strong> — ₹299
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product">
+        <strong>Signed Guitar Pick</strong> — ₹199
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <p><small>*This store is only for college project demo (not real orders).</small></p>
+</section>
+
+<!-- GALLERY SECTION -->
+<section id="gallery">
+    <h2>📸 Gallery</h2>
+
+    <!-- Live Concert -->
+    <img src="https://images.unsplash.com/photo-1511376777868-611b54f68947?auto=format&fit=crop&w=1000&q=60"
+         class="gallery-image">
+
+    <!-- Backstage -->
+    <img src="https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=1000&q=60"
+         class="gallery-image">
+
+    <!-- Album Cover Style -->
+    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=1000&q=60"
+         class="gallery-image">
+
+    <!-- Recording Studio -->
+    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1000&q=60"
+         class="gallery-image">
+
+    <p><small>*You can replace these links with your own images anytime.</small></p>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 ThunderBeats Music Band | Student Project | Rock the Code 🎸
+</footer>
+
+</body>
+</html>
